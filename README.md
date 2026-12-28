@@ -6,6 +6,7 @@ A procedural, browser-based industrial techno groovebox built with **Vite**, **T
 
 Published automatically from `main` via GitHub Actions: [https://onceuponoleg.github.io/IndustrialSynth](https://onceuponoleg.github.io/IndustrialSynth/)
 
+![STAHLDECK PREVIEW](images/preview.png)
 
 ## Features
 
