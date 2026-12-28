@@ -1,0 +1,169 @@
+/* --- DARK THEME: DARK STEEL --- */
+:root {
+  --bg-chassis: #080b0f;
+  --chassis-stripe: rgba(255, 255, 255, 0.012);
+  --chassis-glow: #141c26;
+
+  --bg-topbar-top: #1e2630;
+  --bg-topbar-bot: #12171e;
+  --bg-panel-top: #1a2029;
+  --bg-panel-bot: #11151b;
+  --bg-inset: #06090d;
+  --bg-cell: #0d1117;
+  --bg-cell-head-top: #161d26;
+  --bg-cell-head-bot: #10151c;
+
+  --border-steel: #2a3340;
+  --border-bright: #435266;
+  --border-cell: #232c39;
+  --border-cell-sub: #1e2632;
+  --border-divider: #1a212b;
+  --bevel-light: rgba(214, 236, 255, 0.09);
+  --bevel-cell: rgba(255, 255, 255, 0.03);
+  --shadow-panel: rgba(0, 0, 0, 0.42);
+  --shadow-inset: rgba(0, 0, 0, 0.78);
+
+  --rivet-hi: #5b6d85;
+  --rivet-lo: #1b222c;
+  --rivet-border: #0b0f14;
+
+  --text-main: #e2ebf5;
+  --text-dim: #798a9e;
+  --text-muted: #526173;
+
+  --accent-ice: #6ec8ff;
+  --accent-ice-bright: #bce6ff;
+  --accent-ice-glow: rgba(110, 200, 255, 0.34);
+  --accent-tint: rgba(110, 200, 255, 0.16);
+
+  --accent-red: #ff2e43;
+  --accent-red-glow: rgba(255, 46, 67, 0.38);
+  --accent-red-tint: rgba(255, 46, 67, 0.18);
+
+  --btn-top: #252f3c;
+  --btn-bot: #161c24;
+  --btn-active-top: #1f364a;
+  --btn-active-bot: #12212f;
+  --btn-hover-text: #ffffff;
+  --btn-active-text: #ffffff;
+
+  --tab-sel-top: #212d3b;
+  --tab-sel-bot: #141c26;
+  --role-bg: #131922;
+  --scene-filled-bg: #1a212b;
+
+  --led-off: #364252;
+  --pad-led-off: #2f3c4e;
+  --stop-border: #542731;
+  --stop-led-off: #47212a;
+
+  --vu-seg-gap: rgba(6, 9, 13, 0.85);
+  --vu-grad: linear-gradient(
+    to top,
+    #367db6 0%,
+    #6ec8ff 66%,
+    #d6f0ff 86%,
+    #ff2e43 100%
+  );
+
+  --modal-backdrop: rgba(5, 8, 12, 0.82);
+
+  /* Knob (dark steel) */
+  --knob-cap-1: #425164;
+  --knob-cap-2: #212833;
+  --knob-cap-3: #12171f;
+  --knob-cap-stroke: #506177;
+  --knob-inner-ring: rgba(188, 230, 255, 0.14);
+  --knob-shadow: rgba(0, 0, 0, 0.55);
+  --knob-track: #1c232e;
+  --knob-arc: #6ec8ff;
+  --knob-pointer: #d4f0ff;
+  --knob-tick: #2c3645;
+  --knob-tick-major: #526378;
+
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Consolas", monospace;
+}
+
+/* --- LIGHT THEME: BRUSHED ALUMINUM / COLD STEEL --- */
+:root[data-theme="light"] {
+  --bg-chassis: #b8c2ce;
+  --chassis-stripe: rgba(255, 255, 255, 0.14);
+  --chassis-glow: #d6dfe9;
+
+  --bg-topbar-top: #eef2f7;
+  --bg-topbar-bot: #d5dde7;
+  --bg-panel-top: #e7edf4;
+  --bg-panel-bot: #d2dbe6;
+  --bg-inset: #cfd8e3;
+  --bg-cell: #dde4ed;
+  --bg-cell-head-top: #d4dde8;
+  --bg-cell-head-bot: #c5d0dd;
+
+  --border-steel: #9ba8b8;
+  --border-bright: #7d8da0;
+  --border-cell: #aebbc9;
+  --border-cell-sub: #a3b1c0;
+  --border-divider: #bcc7d4;
+  --bevel-light: rgba(255, 255, 255, 0.78);
+  --bevel-cell: rgba(255, 255, 255, 0.52);
+  --shadow-panel: rgba(22, 34, 48, 0.18);
+  --shadow-inset: rgba(22, 34, 48, 0.18);
+
+  --rivet-hi: #ffffff;
+  --rivet-lo: #8392a4;
+  --rivet-border: #637386;
+
+  --text-main: #121b26;
+  --text-dim: #46576a;
+  --text-muted: #657689;
+
+  --accent-ice: #0072cc;
+  --accent-ice-bright: #0058a3;
+  --accent-ice-glow: rgba(0, 114, 204, 0.28);
+  --accent-tint: rgba(0, 114, 204, 0.14);
+
+  --accent-red: #d91c34;
+  --accent-red-glow: rgba(217, 28, 52, 0.3);
+  --accent-red-tint: rgba(217, 28, 52, 0.14);
+
+  --btn-top: #f2f5f9;
+  --btn-bot: #cfd8e3;
+  --btn-active-top: #0c7ad1;
+  --btn-active-bot: #005ca8;
+  --btn-hover-text: #091119;
+  --btn-active-text: #ffffff;
+
+  --tab-sel-top: #f4f8fc;
+  --tab-sel-bot: #d9e5f2;
+  --role-bg: #cfd8e3;
+  --scene-filled-bg: #e8eef5;
+
+  --led-off: #92a1b2;
+  --pad-led-off: #9aa9ba;
+  --stop-border: #be7883;
+  --stop-led-off: #c2858f;
+
+  --vu-seg-gap: rgba(207, 216, 227, 0.88);
+  --vu-grad: linear-gradient(
+    to top,
+    #1c6fb8 0%,
+    #0084e8 66%,
+    #004f94 86%,
+    #d91c34 100%
+  );
+
+  --modal-backdrop: rgba(18, 27, 38, 0.56);
+
+  /* Knob (machined light metal) */
+  --knob-cap-1: #f7fafe;
+  --knob-cap-2: #cbd5e1;
+  --knob-cap-3: #9aa8b9;
+  --knob-cap-stroke: #6f7f93;
+  --knob-inner-ring: rgba(255, 255, 255, 0.65);
+  --knob-shadow: rgba(22, 34, 48, 0.28);
+  --knob-track: #b4c0ce;
+  --knob-arc: #0072cc;
+  --knob-pointer: #0f1924;
+  --knob-tick: #9aa8b8;
+  --knob-tick-major: #556679;
+}
