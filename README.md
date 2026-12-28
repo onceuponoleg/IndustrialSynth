@@ -4,9 +4,9 @@ A procedural, browser-based industrial techno groovebox built with **Vite**, **T
 
 ## Live Demo
 
-Published automatically from `main` via GitHub Actions:
+Published automatically from `main` via GitHub Actions: [https://onceuponoleg.github.io/IndustrialSynth](https://onceuponoleg.github.io/IndustrialSynth/)
 
-- **URL:** `https://<username>.github.io/<repo>/`
+![STAHLDECK PREVIEW](images/preview.png)
 
 ## Features
 
@@ -94,13 +94,11 @@ S2 LAYER (Synth Slot) ──────────┘                   │
     │   │   └── euclidean.ts      # Euclidean rhythm helper (legacy/utility)
     │   └── theory/
     │       ├── prng.ts       # Seeded Mulberry32 PRNG
-    │       ├── scales.ts     # Harmonic Lock scales & MIDI/Hz conversion
-    │       └── harmony.ts    # Duplicate of scales.ts (legacy/unused)
+    │       └── scales.ts     # Harmonic Lock scales & MIDI/Hz conversion
     ├── dsp/
     │   ├── curves.ts         # Soft-saturation WaveShaper curve
     │   ├── noise.ts          # White & 15-bit LFSR noise buffers
     │   └── worklets/
-    │       └── glitch-processor.js # Legacy standalone worklet (unused; inlined in MasterFxRack)
     ├── modules/
     │   ├── drums/industrial-drums/IndustrialDrums.ts
     │   ├── synths/
@@ -112,8 +110,6 @@ S2 LAYER (Synth Slot) ──────────┘                   │
         ├── DisplayCanvas.ts  # 60 FPS oscilloscope & step bar
         └── Knob.ts           # SVG rotary encoder (drag, wheel, Shift, dblclick)
 ```
-
-*(Note: `public/worklets/glitch-processor.js`, `src/dsp/worklets/glitch-processor.js`, and `src/core/theory/harmony.ts` are not imported at runtime and can be removed safely.)*
 
 ## Local Development
 
@@ -130,11 +126,3 @@ npm run dev       # Start Vite dev server on http://localhost:5173
 npm run build     # Type-check with tsc and build production bundle into dist/
 npm run preview   # Serve dist/ locally to verify the production build
 ```
-
-## GitHub Pages Deployment & Branching
-
-- Develop features and fixes on separate branches (e.g., `feat/...`, `fix/...`) and open Pull Requests into `main`.
-- `.github/workflows/ci.yml` runs `npm run build` (`tsc && vite build`) on Pull Requests targeting `main` without publishing.
-- Pushing or merging into `main` (or manually triggering the workflow via `workflow_dispatch`) runs `.github/workflows/deploy.yml`, building `dist/` and publishing it to GitHub Pages.
-- In your repository settings, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
-- `vite.config.ts` uses `base: './'` so assets resolve cleanly under a GitHub Pages repository subpath.
