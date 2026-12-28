@@ -2,7 +2,7 @@ name: CI Check
 
 on:
   pull_request:
-    branches: ["main"]
+    branches: ['main']
 
 permissions:
   contents: read
@@ -15,13 +15,23 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout PR (SHA-256 compatible)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REF_NAME: ${{ github.head_ref }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
           REPO: ${{ github.repository }}
         run: |
-          git clone --depth 1 --branch "$REF_NAME" "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" .
+          git init --object-format=sha256
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          git fetch --depth 1 origin "refs/pull/${PR_NUMBER}/merge" || git fetch --depth 1 origin "refs/pull/${PR_NUMBER}/head"
+          git checkout FETCH_HEAD
+
+      - name: Repository hygiene check
+        run: |
+          if git ls-files | grep -E '^(node_modules|dist)/'; then
+            echo "Error: Build artifacts or node_modules must not be committed."
+            exit 1
+          fi
 
       - name: Setup Node.js
         uses: actions/setup-node@v4

@@ -1,0 +1,37 @@
+name: Bug Report
+description: Report broken audio, UI issues, or unexpected behavior
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the bug and what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open STAHLDECK // MK2
+        2. Select mode / synth / preset...
+        3. Click PLAY and adjust...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & OS
+      placeholder: "e.g., Chrome 131 on Windows 11"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scene_code
+    attributes:
+      label: Scene Code (optional)
+      description: Click CODE in the top bar and paste the IDK2:... string if the issue depends on specific settings.
+      render: text
