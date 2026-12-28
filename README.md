@@ -4,7 +4,7 @@ A procedural, browser-based industrial techno groovebox built with **Vite**, **T
 
 ## Live Demo
 
-Published automatically from `master` via GitHub Actions:
+Published automatically from `main` via GitHub Actions:
 
 - **URL:** `https://<username>.github.io/<repo>/`
 
@@ -71,8 +71,8 @@ S2 LAYER (Synth Slot) ──────────┘                   │
 ```text
 .
 ├── .github/workflows/
-│   ├── ci.yml                # Runs type-check & build on PRs to master
-│   └── deploy.yml            # Builds & deploys dist/ to GitHub Pages on master
+│   ├── ci.yml                # Runs type-check & build on PRs to main
+│   └── deploy.yml            # Builds & deploys dist/ to GitHub Pages on main
 ├── index.html
 ├── package.json
 ├── tsconfig.json
@@ -133,8 +133,8 @@ npm run preview   # Serve dist/ locally to verify the production build
 
 ## GitHub Pages Deployment & Branching
 
-- Develop features and fixes on separate branches (e.g., `feat/...`, `fix/...`) and open Pull Requests into `master`.
-- `.github/workflows/ci.yml` runs `npm run build` (`tsc && vite build`) on Pull Requests targeting `master` without publishing.
-- Pushing or merging into `master` (or manually triggering the workflow via `workflow_dispatch`) runs `.github/workflows/deploy.yml`, building `dist/` and publishing it to GitHub Pages.
+- Develop features and fixes on separate branches (e.g., `feat/...`, `fix/...`) and open Pull Requests into `main`.
+- `.github/workflows/ci.yml` runs `npm run build` (`tsc && vite build`) on Pull Requests targeting `main` without publishing.
+- Pushing or merging into `main` (or manually triggering the workflow via `workflow_dispatch`) runs `.github/workflows/deploy.yml`, building `dist/` and publishing it to GitHub Pages.
 - In your repository settings, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
 - `vite.config.ts` uses `base: './'` so assets resolve cleanly under a GitHub Pages repository subpath.
