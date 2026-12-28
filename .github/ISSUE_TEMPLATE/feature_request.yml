@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new synth engine, FX, pattern mode, or UX improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to add or improve?
+      description: Describe the feature and how it fits the industrial groovebox workflow.
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Musical / technical details (optional)
+      description: Parameters, controls, or DSP ideas.
