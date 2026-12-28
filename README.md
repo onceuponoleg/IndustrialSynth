@@ -112,8 +112,6 @@ S2 LAYER (Synth Slot) ──────────┘                   │
         └── Knob.ts           # SVG rotary encoder (drag, wheel, Shift, dblclick)
 ```
 
-*(Note: `public/worklets/glitch-processor.js`, `src/dsp/worklets/glitch-processor.js`, and `src/core/theory/harmony.ts` are not imported at runtime and can be removed safely.)*
-
 ## Local Development
 
 ### Prerequisites
