@@ -4,9 +4,8 @@ A procedural, browser-based industrial techno groovebox built with **Vite**, **T
 
 ## Live Demo
 
-Published automatically from `main` via GitHub Actions:
+Published automatically from `main` via GitHub Actions: [https://onceuponoleg.github.io/IndustrialSynth](https://onceuponoleg.github.io/IndustrialSynth/)
 
-- **URL:** `https://<username>.github.io/<repo>/`
 
 ## Features
 
